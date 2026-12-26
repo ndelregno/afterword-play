@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#1d2330" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <!-- Installable as an app (home-screen icon, opens full-screen). Icons are made from
+         scripts/og/app-icon.svg; the install button and iPhone tip are in src/components/InstallApp.tsx. -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Tailword" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <script>
+      // Light or dark before the page draws: the player's Appearance choice, or the device's
+      // setting (src/theme.ts; keep in step). Auto follows the device when it switches.
+      (function () {
+        var KEY = 'compounded.theme.v1';
+        var dark = window.matchMedia('(prefers-color-scheme: dark)');
+        function apply() {
+          var t = null;
+          try { t = localStorage.getItem(KEY); } catch (e) {}
+          document.documentElement.dataset.theme = t === 'light' || t === 'dark' ? t : dark.matches ? 'dark' : 'light';
+        }
+        apply();
+        dark.addEventListener('change', apply);
+      })();
+    </script>
+    <title>Tailword</title>
+    <!-- Link previews (Messages, WhatsApp, Facebook, X, Discord…). The image is made from
+         scripts/og/og-image.html (1200×630); previews need absolute URLs. -->
+    <meta name="description" content="A free daily word game: chain words into compound words and two-word phrases. dog → house → party." />
+    <link rel="canonical" href="https://tailword.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Tailword" />
+    <meta property="og:title" content="Tailword: the game of building chains of words" />
+    <meta property="og:description" content="Chain words into compound words and two-word phrases: dog → house → party. A new Span puzzle every day, plus Endless." />
+    <meta property="og:url" content="https://tailword.app/" />
+    <meta property="og:image" content="https://tailword.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Tailword: dog → house → party → line makes doghouse, house party, party line." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <style>.boot{text-align:center;color:#5c6475;margin:30vh 16px 0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}[data-theme=dark] body{background:#14171f}[data-theme=dark] .boot{color:#9aa2b4}</style>
+    <script type="module" crossorigin src="./assets/index-DFIZYesp.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CXk4nNV4.css">
+  </head>
+  <body>
+    <div id="root"><p class="boot">Loading Tailword…</p></div>
+      <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"997bdbffb1f6461ead36dd0261f11f03"}'></script>
+  </body>
+</html>
