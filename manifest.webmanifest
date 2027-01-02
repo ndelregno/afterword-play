@@ -1,0 +1,16 @@
+{
+  "name": "Tailword",
+  "short_name": "Tailword",
+  "description": "Chain words into compound words and two-word phrases: dog → house → party. A new Span puzzle every day, plus Endless.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14171f",
+  "theme_color": "#1d2330",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
